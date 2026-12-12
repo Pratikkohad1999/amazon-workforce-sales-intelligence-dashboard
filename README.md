@@ -15,7 +15,7 @@
 
 ## 📸 Dashboard Preview
 
-![Amazon Workforce and Sales Intelligence Dashboard](Amazon Workforce and Sales Dashboard (New)/images/Amazon Workforce And Sales Intelligence Dashboard Screenshot 1.png)
+![Amazon Workforce and Sales Intelligence Dashboard](images/dashboard.png)
 
 
 

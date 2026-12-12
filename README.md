@@ -187,15 +187,9 @@ Six PivotTables were created on the `PivotTable` sheet:
 | 5 | Effective vs Total Sales | Order Date (Months) | Sum of Effective Sale and Total Amount |
 | 6 | Avg Delivery Time | Region | Average of Delivery Time |
 
-### 🔹 Step 6: Calculate KPIs
-On the `KPIs` sheet, KPI pivots were created for total revenue, effective revenue, delivery status counts, fast-delivery %, top 3 regions and highest-selling product. The regional cancellation rate uses `GETPIVOTDATA`:
 
-```excel
-Cancellation Rate = GETPIVOTDATA("Sum of Cancelled Orders", $G$4, "Region", "North")
-                  / GETPIVOTDATA("Count of Order ID",       $G$4, "Region", "North")
-```
 
-### 🔹 Step 7: Design Charts
+### 🔹 Step 6: Design Charts
 Matched each question to the right chart type:
 
 | Question type | Chart |
@@ -206,13 +200,13 @@ Matched each question to the right chart type:
 | Share of a whole | 🥧 Pie chart |
 | Rank by value | 📉 Horizontal bar chart |
 
-### 🔹 Step 8: Add Slicers for Interactivity
+### 🔹 Step 7: Add Slicers for Interactivity
 Slicers for **Region**, **Payment Method** and **Delivery Status** are connected to all pivots, so every chart and KPI updates together when you click a filter.
 
-### 🔹 Step 9: Assemble the Dashboard
+### 🔹 Step 8: Assemble the Dashboard
 Arranged slicers on the left, charts in the middle and KPI cards on the right, using a consistent Amazon-inspired navy/orange colour theme, so the most important numbers are readable in seconds.
 
-### 🔹 Step 10: Document Insights & Recommendations
+### 🔹 Step 9: Document Insights & Recommendations
 Wrote the analysis, insight and action for each question in the `Brain Storming` sheet (summarised below).
 
 ---
@@ -341,8 +335,6 @@ Wrote the analysis, insight and action for each question in the `Brain Storming`
 6. 📅 **November is the strongest month** (6,312 total, 4,810 effective), a likely seasonal peak. March, April and August had **zero effective sales**.
 7. 🌍 **East and Central are the slowest to deliver** (about 4.2–4.3 days), while South is the fastest (3.3 days).
 
-### 🔎 Extra exploratory observation (not on the dashboard)
-Carriers differ in cancellation rate (USPS 36%, DHL and FedEx 33%, Amazon Logistics 28%, UPS 24%) and in average delivery time (FedEx 4.4 days, DHL 3.0 days). ⚠️ Each partner has only 14–29 orders, so treat this as a hint to investigate, not a conclusion.
 
 ---
 
@@ -403,8 +395,8 @@ Carriers differ in cancellation rate (USPS 36%, DHL and FedEx 33%, Amazon Logist
 ## 👤 Author
 
 **Praatik Kohadd**
-🔗 [LinkedIn]([https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/pratik-kohad-%F0%9F%87%AE%F0%9F%87%B3-ab865719a/)) 
-· 💻 [GitHub](https://github.com/Pratikkohad1999)
+- 💼 GitHub: [@Pratikkohad1999](https://github.com/Pratikkohad1999)
+- 🔗 LinkedIn: [@pratik-kohad-🇮🇳-ab865719a](linkedin.com/in/pratik-kohad-🇮🇳-ab865719a/)
 
 ---
 

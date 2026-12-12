@@ -15,7 +15,7 @@
 
 ## 📸 Dashboard Preview
 
-![Amazon Workforce and Sales Intelligence Dashboard](images/Amazon Workforce And Sales Intelligence Dashboard Screenshot 1.png)
+![Amazon Workforce and Sales Intelligence Dashboard](Amazon Workforce and Sales Dashboard (New)/images/Amazon Workforce And Sales Intelligence Dashboard Screenshot 1.png)
 
 > 💡 **Tip:** GitHub cannot render Excel slicers or interactivity. Download the `.xlsx` file from this repo to filter the dashboard by **Region**, **Payment Method** and **Delivery Status**.
 
